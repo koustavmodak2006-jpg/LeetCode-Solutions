@@ -419,11 +419,13 @@ Soloutions of LeetCode
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [3310-remove-methods-from-project](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -493,11 +495,13 @@ Soloutions of LeetCode
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0100-same-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Geometry
 |  |
