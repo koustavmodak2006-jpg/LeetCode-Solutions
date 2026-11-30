@@ -132,6 +132,7 @@ Soloutions of LeetCode
 | [0070-climbing-stairs](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0486-predict-the-winner](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
@@ -258,6 +259,7 @@ Soloutions of LeetCode
 | [0043-multiply-strings](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0657-robot-return-to-origin](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0657-robot-return-to-origin) |
 | [1260-shift-2d-grid](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1260-shift-2d-grid) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -393,6 +395,7 @@ Soloutions of LeetCode
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
