@@ -1,9 +1,9 @@
 class Solution:
     def addDigits(self, num: int) -> int:
-        n=str(num)
-        while len(n) > 1:
+        num=str(num)
+        while len(num) > 1:
             sum = 0
-            for i in n:
+            for i in num:
                 sum+=int(i)
-            n=str(sum)
-        return int(n)
+            num=str(sum)
+        return int(num)
