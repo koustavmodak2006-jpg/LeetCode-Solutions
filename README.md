@@ -445,6 +445,7 @@ Soloutions of LeetCode
 ## Enumeration
 |  |
 | ------- |
+| [1291-sequential-digits](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1291-sequential-digits) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
