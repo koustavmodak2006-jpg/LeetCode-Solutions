@@ -1,7 +1,11 @@
 class Solution:
     def firstMatchingIndex(self, s: str) -> int:
-        n = len(s)
-        for i in range(n):
-            if s[i] == s[n-1-i]:
+        i = 0
+        j = len(s) - 1
+        while i <= j:
+            if s[i] == s[j]:
                 return i
+            i+=1
+            j-=1
+        
         return -1
