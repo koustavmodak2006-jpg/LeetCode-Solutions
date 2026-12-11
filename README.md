@@ -55,6 +55,7 @@ Soloutions of LeetCode
 | [2089-find-target-indices-after-sorting-array](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2540-minimum-common-value](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2540-minimum-common-value) |
 | [2574-left-and-right-sum-differences](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -466,6 +467,7 @@ Soloutions of LeetCode
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1732-find-the-highest-altitude](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1732-find-the-highest-altitude) |
 | [1872-stone-game-viii](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [2574-left-and-right-sum-differences](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3903-smallest-stable-index-i](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
