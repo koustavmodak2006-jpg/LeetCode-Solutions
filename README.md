@@ -139,6 +139,7 @@ Soloutions of LeetCode
 | [0168-excel-sheet-column-title](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0836-rectangle-overlap) |
@@ -612,4 +613,8 @@ Soloutions of LeetCode
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
