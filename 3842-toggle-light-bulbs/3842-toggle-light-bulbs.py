@@ -6,4 +6,4 @@ class Solution:
                 res.add(bulb)
             else:
                 res.remove(bulb)
-        return sorted(list(res))
+        return sorted(res)
