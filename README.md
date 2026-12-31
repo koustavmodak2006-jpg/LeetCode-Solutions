@@ -478,6 +478,7 @@ Soloutions of LeetCode
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/koustavmodak2006-jpg/LeetCode-Solutions/tree/master/3310-remove-methods-from-project) |
 ## Enumeration
 |  |
